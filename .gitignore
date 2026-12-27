@@ -1,0 +1,4 @@
+# Ignoring vcd and sim files
+
+*.vcd
+sim
